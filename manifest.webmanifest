@@ -1,0 +1,19 @@
+{
+  "name": "导游考试刷题",
+  "short_name": "导游刷题",
+  "description": "导游考试刷题：支持离线缓存、滑动切屏、闪卡背题与跨单元模拟卷。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f5fd",
+  "theme_color": "#0b8088",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
